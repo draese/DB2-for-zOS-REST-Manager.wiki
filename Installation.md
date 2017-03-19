@@ -7,6 +7,8 @@ You have two options to run the DB2 for z/OS REST Manager on your local Mac...
 - Chose "Open" from the Context menu.
 - When asked, chose to Open the application
 
+![Open Warning](http://www.draese.de/oliver/RESTClient/open.png)
+
 The program is digitally signed. After having it started once, you should be able to start/run it like any other application. (Might depend on your MacOS GateKeeper settings)
 
 ## 2) ...or compile and run it on your machine
