@@ -17,3 +17,16 @@ As an alternative to the download option, you can compile the project yourself. 
 - Run the `xcodebuild` command from within the same directory
 
 After few seconds, the build should succeed. The application bundle will be stored relative to your current path location in `build/Release/DB2 for zOS REST Manager.app`. You can of course also open the project in XCode and trigger the build from there.
+
+    ...
+    Signing Identity:     "-"
+    
+    /usr/bin/codesign --force --sign - --timestamp=none /Users/xyz/Projects/client/DB2-for-zOS-REST-Manager/build/Release/DB2 for zOS REST Manager.app
+    
+    RegisterWithLaunchServices build/Release/DB2\ for\ zOS\ REST\ Manager.app
+        cd /Users/xyz/Projects/client/DB2-for-zOS-REST-Manager
+        builtin-lsRegisterURL /Users/xyz/Projects/client/DB2-for-zOS-REST-Manager/build/Release/DB2 for zOS REST Manager.app
+    
+    ** BUILD SUCCEEDED **
+
+The code by default doesn't store user passwords (as provided on the connection settings panel) for security reasons. You can add a *define* to the active compilation conditions (on the build settings page in XCode) to override this option. Specify `STOREPASSWD` as new variable in your ACC configuration and recompile. Please note, that this isn't recommended because the password will be stored in plain text in the application settings. Only do this if you can ensure that nobody/nothing has access to your machine.
