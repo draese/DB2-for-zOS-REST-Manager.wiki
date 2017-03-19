@@ -2,3 +2,4 @@ Recently, IBM added native REST capabilities to DB2 for z/OS in the versions 11 
 
 **What to read next:**
 * [How To - Getting started](https://github.com/draese/DB2-for-zOS-REST-Manager/wiki/How-To)
+* [Installation](https://github.com/draese/DB2-for-zOS-REST-Manager/wiki/Installation)
