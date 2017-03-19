@@ -1,4 +1,4 @@
 Recently, IBM added native REST capabilities to DB2 for z/OS in the versions 11 and 12. This allows application developers to invoke stored procedures, execute queries or perform any kind of DML using a HTTP based request. The setup of the REST functionality is fairly simple. It is described well on this developerWorks article. But to list the available services, register a new one (based on your SQL) or also to drop a service, you have to issue your REST based management calls via whatever test REST client yourself. This can be cumbersome and it might be easy to forget the required JSON keys. That's why I developed this simple MacOS management client. It doesn't have any prerequisite (i.e. JCC) because it by itself uses the DB2 REST functionality to manage the services. 
 
-What to read next:
-[How To - Getting started](https://github.com/draese/DB2-for-zOS-REST-Manager/wiki/How-To)
+**What to read next:**
+* [How To - Getting started](https://github.com/draese/DB2-for-zOS-REST-Manager/wiki/How-To)
