@@ -9,10 +9,6 @@ After pressing the "Get registered services" button, the application shows all c
 The table also displays the URL (last column) that can be used by your applications to invoke the registered REST service.
 By pressing the "Register new..." button, you can open a sheet that allows to specify the name (must be unique), an optional description and package name as well as the SQL statement that is supposed to be executed when the service is invoked via REST call.
 
-![Register new...](http://www.draese.de/oliver/RESTClient/register.png)
-
 Additional bind options can be specified by pressing the "Bind Options..." button.
-
-![Bind Options](http://www.draese.de/oliver/RESTClient/options.png)
 
 As soon as the "Register" button is pressed, the application tries to register your SQL as new REST service within DB2. The table with all services will be refreshed, also revealing the URL that is required to trigger your new service.
